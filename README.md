@@ -25,4 +25,4 @@ B.Tech CSE, IUST (2022–26) · Open to roles in **Bengaluru, Delhi NCR and remo
 
 ### Get in touch
 
-📧 rasimwani27@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/rasim-wani-992690456/) · 🌐 [Portfolio](https://rassim-muzaffar.vercel.app)
+📧 rasimwani27@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/rassim-muzaffar) · 🌐 [Portfolio](https://rassim-muzaffar.vercel.app)
